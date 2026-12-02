@@ -1,0 +1,6 @@
+{
+  "name": "Aura Gourmet - Luxury Restaurant & Dining",
+  "description": "Professional luxury restaurant website with online ordering, table reservations, and comprehensive admin dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
